@@ -17,7 +17,20 @@ MRICron is an image viewing software tool for neuroimaging data. It is freely av
    * Follow the installation link from [MRICron's web site](http://people.cas.sc.edu/rorden/mricron/index.html)
 
 ## Communication
+### Regular meeting
+A weekly meeting should be scheduled.
+
 ### Slack
 I prefer to use Slack for any communications related to this project, rather than emails. You need to be added to the channel specific for this project **3dvolume**.
 
 ### GitHub
+You need to be added as the developer to this GitHub repo, so that you can push codes.
+
+### Wiki (via GitHub)
+We use Wiki to host working documents for different tasks, data, and updates.
+
+
+## Data
+Some example brain imaging data will be shared.
+  * Structural brain MRI
+  * Functional MRI
