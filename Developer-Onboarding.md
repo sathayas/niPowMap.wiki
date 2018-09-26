@@ -3,6 +3,9 @@ Welcome! You are joining this project as a developer. This document helps you ge
 
 ## Tools
 These are the tools you need for the project
+### Computer
+   * You need a computer to code for this project.   
+
 ### Python
    * You need Python itself (3.6 or later)
    * Libraries
