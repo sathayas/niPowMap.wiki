@@ -1,4 +1,4 @@
-# Developer onborading
+# Developer onboarding
 Welcome! You are joining this project as a developer. This document helps you get organized with the tools and resources associated with this project.
 
 ## Tools
