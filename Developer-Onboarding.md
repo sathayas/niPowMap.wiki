@@ -14,6 +14,7 @@ These are the tools you need for the project
 ### MATLAB
    * MATLAB - should be available from IT
    * NIfTI toolbox - Legacy version available from [Matlab Central](https://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image). 
+   * PowerMap - available in [SourceForge](https://sourceforge.net/projects/powermap/)
 
 ### MRICron
 MRICron is an image viewing software tool for neuroimaging data. It is freely available. 
