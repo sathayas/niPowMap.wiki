@@ -36,5 +36,8 @@ We use Wiki to host working documents for different tasks, data, and updates.
 
 ## Data
 Some example brain imaging data will be shared.
-  * Structural brain MRI
-  * Functional MRI
+  * Structural brain MRI (Coming soon)
+  * Functional MRI [tstat1.nii.gz](https://utexas.box.com/shared/static/vyxbit482skhgeegwbu2twf8ycvw4sto.gz)
+  * Mask image [mask.nii.gz](https://utexas.box.com/shared/static/nsmj9oc7v2jjro8w0pjvcmrwfmd52e2o.gz)
+
+
