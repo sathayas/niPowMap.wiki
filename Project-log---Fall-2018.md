@@ -236,3 +236,6 @@ The function **`pm_est_resels.m`** calculates the volume information of a binary
 
 ### *Task*
 1. Try `pm_est_resels.m` function with the mask image `mask.nii.gz`. You can use `fwhm_info = [1 1 1]`. 
+```
+[47	-109.416922663253	15495.5776301671	288678.000000000]
+```
