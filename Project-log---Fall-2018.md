@@ -129,6 +129,54 @@ srow_y          : [   0.    2.    0. -126.]
 srow_z          : [  0.   0.   2. -72.]
 intent_name     : b''
 magic           : b'n+1'
+----------------------------------------------------------------------------------------------------------------
+### MATLAB
+       sizeof_hdr: 348
+        data_type: ''
+          db_name: ''
+          extents: 0
+    session_error: 0
+          regular: 'r'
+         dim_info: 0
+               dim: [3 91 109 91 1 1 1 1]
+         intent_p1: 0
+         intent_p2: 0
+         intent_p3: 0
+       intent_code: 0
+          datatype: 16
+            bitpix: 32
+       slice_start: 0
+            pixdim: [1 2 2 2 2.5000 0 0 0]
+        vox_offset: 352
+         scl_slope: 1
+         scl_inter: 0
+         slice_end: 0
+        slice_code: 0
+        xyzt_units: 10
+           cal_max: 0
+           cal_min: 0
+    slice_duration: 0
+           toffset: 0
+             glmax: 1
+             glmin: 0
+        descrip: 'FSL5.0'
+       aux_file: ''
+     qform_code: 0
+     sform_code: 0
+      quatern_b: 0
+      quatern_c: 1
+      quatern_d: 0
+      qoffset_x: 90
+      qoffset_y: -126
+      qoffset_z: -72
+         srow_x: [-2 0 0 90]
+         srow_y: [0 2 0 -126]
+         srow_z: [0 0 2 -72]
+    intent_name: ''
+          magic: 'n+1'
+     originator: [46 64 37 0 -32768]
+     rot_orient: [1 2 3]
+    flip_orient: [3 0 0]
 ```
 ## Volume, surface area calculation
 ### MATLAB
