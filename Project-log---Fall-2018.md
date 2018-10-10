@@ -22,6 +22,7 @@ X_nii = nii.get_data()
 ### *Task*
 1. Read **`tstat1.nii.gz`** and **`mask.nii.gz`** in both MATLAB and Python. Compare the size of the array, intensities from a few randomly chosen voxels.
 
+### **`tstat1.nii.gz`**
 ```
 data shape (91, 109, 91)
 affine: 
