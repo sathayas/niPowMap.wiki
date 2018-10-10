@@ -22,6 +22,60 @@ X_nii = nii.get_data()
 ### *Task*
 1. Read **`tstat1.nii.gz`** and **`mask.nii.gz`** in both MATLAB and Python. Compare the size of the array, intensities from a few randomly chosen voxels.
 
+'''
+data shape (91, 109, 91)
+affine: 
+[[  -2.    0.    0.   90.]
+ [   0.    2.    0. -126.]
+ [   0.    0.    2.  -72.]
+ [   0.    0.    0.    1.]]
+metadata:
+<class 'nibabel.nifti1.Nifti1Header'> object, endian='<'
+sizeof_hdr      : 348
+data_type       : b''
+db_name         : b''
+extents         : 0
+session_error   : 0
+regular         : b'r'
+dim_info        : 0
+dim             : [  3  91 109  91   1   1   1   1]
+intent_p1       : 0.0
+intent_p2       : 0.0
+intent_p3       : 0.0
+intent_code     : t test
+datatype        : float32
+bitpix          : 32
+slice_start     : 0
+pixdim          : [-1.  2.  2.  2.  1.  0.  0.  0.]
+vox_offset      : 0.0
+scl_slope       : nan
+scl_inter       : nan
+slice_end       : 0
+slice_code      : unknown
+xyzt_units      : 10
+cal_max         : 10.15103
+cal_min         : -10.756534
+slice_duration  : 0.0
+toffset         : 0.0
+glmax           : 0
+glmin           : 0
+descrip         : b'FSL5.0'
+aux_file        : b''
+qform_code      : mni
+sform_code      : mni
+quatern_b       : 0.0
+quatern_c       : 1.0
+quatern_d       : 0.0
+qoffset_x       : 90.0
+qoffset_y       : -126.0
+qoffset_z       : -72.0
+srow_x          : [-2.  0.  0. 90.]
+srow_y          : [   0.    2.    0. -126.]
+srow_z          : [  0.   0.   2. -72.]
+intent_name     : b''
+magic           : b'n+1'
+'''
+
 ## Volume, surface area calculation
 ### MATLAB
 The function **`pm_est_resels.m`** calculates the volume information of a binary mask image. It takes two inputs: **fwhm_info** and the file name for the mask image. Then it returns a 4D vector with these elements:
