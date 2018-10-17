@@ -239,3 +239,10 @@ The function **`pm_est_resels.m`** calculates the volume information of a binary
 ```
 [47	-109.416922663253	15495.5776301671	288678.000000000]
 ```
+
+# Week of October 17
+***
+
+## Search for a Python library
+
+The goal is to calculate the volume and surface area using a Python library. I did a very very brief research in the past, and there are some libraries that sound promising, including `skimage`, `trimesh`, `meshpy`, etc.
