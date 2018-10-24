@@ -248,5 +248,5 @@ The function **`pm_est_resels.m`** calculates the volume information of a binary
 The goal is to calculate the volume and surface area using a Python library. I did a very very brief research in the past, and there are some libraries that sound promising, including `skimage`, `trimesh`, `meshpy`, etc.
 
 ## Plotpy
-# create an plotly animation with slider that cycles through MRI cross-sections of a human brain.
+### create an plotly animation with slider that cycles through MRI cross-sections of a human brain.
 https://plot.ly/python/visualizing-mri-volume-slices/
