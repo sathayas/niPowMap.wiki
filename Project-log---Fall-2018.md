@@ -250,3 +250,9 @@ The goal is to calculate the volume and surface area using a Python library. I d
 ## Plotpy
 ### create an plotly animation with slider that cycles through MRI cross-sections of a human brain.
 https://plot.ly/python/visualizing-mri-volume-slices/
+
+## Matplotlib (+ skimage + numpy)
+### Matplotlib's event handler API to display the slices of an MRI data set.
+https://www.datacamp.com/community/tutorials/matplotlib-3d-volumetric-data
+https://ugoproto.github.io/ugo_py_doc/Viewing+3D+Volumetric+Data+With+Matplotlib/
+
